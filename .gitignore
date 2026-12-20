@@ -1,2 +1,6 @@
 __pycache__/
 *.pyc
+
+salida_ele/
+salida_conciliacion/
+.venv/
