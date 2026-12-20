@@ -1,0 +1,21 @@
+[
+  {
+    "total_lines": 2,
+    "emails": [
+      "billing@example.com"
+    ],
+    "dates": [
+      "06/12/2001"
+    ],
+    "times": [
+      "0900 Hs"
+    ],
+    "amounts": [
+      "$1,250.50"
+    ],
+    "lines": [
+      "User: carrasco | date: 06/12/2001 time: 0900 Hs",
+      "Invoice $1,250.50 billing@example.com"
+    ]
+  }
+]
