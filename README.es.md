@@ -16,4 +16,8 @@ source .venv/bin/activate
 pip install -r requirements.txt
 python3 src/etl_pipeline.py
 python3 src/validator_es.py
-README.es.md
+
+```
+
+## Salidas y validación
+- Genera `salida_ele/validos.json` y `salida_ele/cola_revision.json` con el motivo exacto de cada error detectado (`falta_folio`, `falta_emisor`, `fecha_invalida_esperada_YYYY-MM-DD`, `total_invalido_o_negativo`, `duplicado`).
